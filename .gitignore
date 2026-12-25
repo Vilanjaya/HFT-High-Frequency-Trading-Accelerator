@@ -1,0 +1,10 @@
+build/
+impl/
+old_work/
+data/
+papers/
+__pycache__/
+*.gprj*
+*.jou
+*.log
+.Xil/

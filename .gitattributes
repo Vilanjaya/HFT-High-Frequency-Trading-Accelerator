@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sv linguist-language=SystemVerilog
+*.fs -text linguist-generated
+*.png binary
